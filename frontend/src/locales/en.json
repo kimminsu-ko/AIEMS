@@ -1,0 +1,214 @@
+{
+  "topbar": {
+    "title": "AIEMS Dashboard",
+    "subtitle": "Energy Management System",
+    "alarm": "Alert",
+    "recent": "Recent Commands",
+    "countryLanguage": "Country/Language",
+    "settings": "Settings"
+  },
+  "rightPanel": {
+    "defaultTitle": "Panel",
+    "alarmTop3": "Alerts",
+    "recentCommand": "Recent Command Results",
+    "countryLanguage": "Country Selection",
+    "settings": "Settings",
+    "selectedResource": "Selected Facility",
+    "control": "Equipment Control",
+    "loadUsage": "Load Usage Status"
+  },
+  "countryPanel": {
+    "searchPlaceholder": "Search country",
+    "languageTitle": "Language",
+    "apply": "Apply",
+    "applied": "Applied"
+  },
+  "settingsPanel": {
+    "regionLanguage": "Country/Language",
+    "loadProfile": {
+      "title": "Load Pattern Prompt",
+      "placeholder": "Example: Office and HVAC loads are high from 9 AM to 6 PM on weekdays, and only critical equipment remains at night.",
+      "save": "Save load pattern",
+      "saving": "Saving",
+      "loading": "Loading",
+      "updated": "Load pattern was updated.",
+      "unchanged": "Same as the existing load pattern.",
+      "error": "Failed to process the load pattern."
+    }
+  },
+  "common": {
+    "thisMonth": "This Month",
+    "noData": "No Data",
+    "save": "Save",
+    "cancel": "Cancel",
+    "apply": "Apply",
+    "close": "Close"
+  },
+  "topology": {
+    "legend": {
+      "title": "Legend",
+      "items": {
+        "powerFlow": "Power flow",
+        "status": "Normal / Warning / Critical",
+        "interlock": "Interlock blocked"
+      }
+    },
+    "selectionOverlay": {
+      "selectedItem": "Selected Item"
+    }
+  },
+  "kpi": {
+    "title": "KPI Summary",
+    "units": {
+      "kwh": "kWh",
+      "won": "KRW",
+      "count": " cases"
+    },
+    "subText": {
+      "vsLastMonth": "vs last month",
+      "basedOnCurrentAlarm": "based on current alerts"
+    },
+    "items": {
+      "generation": {
+        "label": "Total Generation"
+      },
+      "consumption": {
+        "label": "Total Consumption"
+      },
+      "selfSufficiency": {
+        "label": "Self-sufficiency"
+      },
+      "saving": {
+        "label": "Cost Saving"
+      }
+    }
+  },
+  "status": {
+    "normal": "Normal",
+    "warning": "Warning",
+    "critical": "Critical",
+    "offline": "Offline",
+    "idle": "Idle",
+    "charging": "Charging",
+    "discharging": "Discharging",
+    "fault": "Fault"
+  },
+  "selectedResource": {
+    "sections": {
+      "summary": "Selected Facility Summary",
+      "control": "Equipment Control",
+      "loadUsage": "Load Usage Overview"
+    },
+    "info": {
+      "equipmentId": "Facility ID",
+      "equipmentType": "Facility Type",
+      "status": "Status",
+      "commsStatus": "Communication",
+      "currentPower": "Current Power",
+      "voltage": "Voltage",
+      "capacity": "Capacity",
+      "empty": "Select an equipment node from the topology.",
+      "editName": "Edit name",
+      "editNamePlaceholder": "Enter a display name"
+    },
+    "control": {
+      "target": "Target",
+      "noneSelected": "None selected",
+      "onlyEssSupported": "Only ESS control commands are currently supported. Select an ESS node to enable control.",
+      "noEssSelected": "No ESS is selected.",
+      "commandSuccess": "Command sent",
+      "commandFailed": "Command failed",
+      "actions": {
+        "startCharge": "Start Charge",
+        "stopCharge": "Stop Charge",
+        "startDischarge": "Start Discharge",
+        "stopDischarge": "Stop Discharge"
+      }
+    },
+    "loadUsage": {
+      "title": "Load Usage Status",
+      "expand": "View all",
+      "collapse": "Compact view",
+      "fallback": {
+        "loadCenter": "Load Center {index}"
+      }
+    },
+    "alias": {
+      "saveAll": "Save changes"
+    }
+  },
+  "aiPerformance": {
+    "title": "AI Savings Performance",
+    "savingLabel": "Avoided grid purchase",
+    "solarOffset": "Actual grid offset",
+    "avgUnitPrice": "Avg. tariff",
+    "selfUseRate": "Self-use rate",
+    "ariaLabel": "Actual solar cost savings gauge",
+    "loading": "Loading savings performance...",
+    "meta": {
+      "formula": "DB aggregate · {offset} used on-site from {solar} actual solar",
+      "tariff": "KEPCO energy charge basis",
+      "empty": "DB-backed performance data is not available yet."
+    }
+  },
+  "powerBalance": {
+    "title": "AI Forecast",
+    "subTitle24h": "24h",
+    "peakExpected": "Peak Expected",
+    "legend": {
+      "generation": "Generation forecast",
+      "demand": "Demand forecast",
+      "net": "Net power forecast"
+    },
+    "ariaLabel": "AI forecast time-series chart",
+    "loading": "Loading AI forecast data...",
+    "emptyState": "AI forecast data is not available yet.",
+    "note": "* Abnormal ranges are highlighted in red."
+  },
+  "recentPanel": {
+    "title": "Recent Command Results",
+    "viewAll": "View All",
+    "viewSummary": "Summary View",
+    "loading": "Loading command history...",
+    "error": "Failed to load command history.",
+    "empty": "No command history to display.",
+    "table": {
+      "time": "Time",
+      "status": "Status",
+      "command": "Command",
+      "target": "Target"
+    },
+    "status": {
+      "success": "Success",
+      "fail": "Failed",
+      "running": "Running",
+      "created": "Created",
+      "blocked": "Blocked",
+      "expired": "Expired",
+      "timeout": "Timed Out"
+    }
+  },
+  "alarmPanel": {
+    "ack": "Acknowledge",
+    "empty": "No active alerts.",
+    "viewAll": "View all alerts",
+    "viewTop5": "Summary view",
+    "level": {
+      "info": "Info",
+      "warning": "Warning",
+      "critical": "Critical"
+    }
+  },
+  "anomalyBanner": {
+    "simple": "Anomaly detected",
+    "detectedWithTarget": "{name} anomaly detected",
+    "level": {
+      "critical": "Anomaly Alert · Critical",
+      "warning": "Anomaly Alert · Warning",
+      "info": "Anomaly Alert"
+    },
+    "summary": "{total} active alerts",
+    "summaryWithCritical": "{critical} critical · {total} total",
+    "openAlarmPanel": "Open alert panel"
+  }
+}
